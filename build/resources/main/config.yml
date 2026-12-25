@@ -1,0 +1,135 @@
+# CarorPati SMP — Ultimate Edition 2.0.0 Main Configuration
+config-version: 2
+
+modules:
+  economy: true
+  banking: true
+  businesses: true
+  auction-house: true
+  jobs: true
+  dynamic-market: true
+  loans: true
+  npcs: true
+  hall-of-fame: true
+  events: true
+  insurance: true
+  property: true
+  guild-treasury: true
+  prestige: true
+
+database:
+  type: SQLITE # SQLITE or MYSQL
+  sqlite:
+    file: data/carorpati.db
+    journal-mode: WAL
+    busy-timeout-ms: 5000
+  mysql:
+    host: 127.0.0.1
+    port: 3306
+    database: carorpati_smp
+    username: carorpati
+    password: change_me
+    use-ssl: false
+    pool-size: 8
+    connection-timeout-ms: 10000
+  backups:
+    enabled: true
+    interval-minutes: 360
+    keep-latest: 14
+    folder: backups
+
+economy:
+  default-currency: cash
+  starting-cash: 1000.0
+  starting-bank: 500.0
+  max-balance: 1000000000000.0
+  transfer-fee-percent: 1.5
+  transfer-tax-percent: 0.5
+  daily-transfer-limit: 250000.0
+  confirm-payment-threshold: 10000.0
+  daily-reward: 500.0
+  weekly-reward: 5000.0
+  currencies:
+    cash:
+      display-name: Cash
+      symbol: "₹"
+      decimal-places: 2
+      transferable: true
+    bank:
+      display-name: Bank Balance
+      symbol: "₹"
+      decimal-places: 2
+      transferable: true
+    gems:
+      display-name: Emerald Gems
+      symbol: "◈"
+      decimal-places: 0
+      transferable: true
+    tokens:
+      display-name: Prestige Tokens
+      symbol: "★"
+      decimal-places: 0
+      transferable: false
+
+banking:
+  daily-interest-rate: 0.015 # 1.5%
+  fixed-deposit-rates:
+    7: 0.04
+    14: 0.09
+    30: 0.22
+  banknote-min-value: 100.0
+  banknote-max-value: 10000000.0
+  max-pin-attempts: 5
+  pin-lockout-minutes: 15
+  safe-deposit-slots: 27
+  branches:
+    - id: central
+      name: CarorPati Central Reserve
+      world: world
+      x: 0.5
+      y: 64.0
+      z: 0.5
+    - id: market-hall
+      name: Grand Bazaar Branch
+      world: world
+      x: 42.5
+      y: 64.0
+      z: -18.5
+
+auction:
+  listing-fee-percent: 2.0
+  sale-tax-percent: 3.5
+  min-duration-hours: 1
+  max-duration-hours: 168
+  default-duration-hours: 48
+  max-active-listings-per-player: 15
+  min-bid-increment-percent: 5.0
+  settlement-interval-seconds: 30
+
+taxes:
+  wealth-tax-enabled: true
+  wealth-tax-threshold: 1000000.0
+  wealth-tax-rate: 0.005
+  business-sales-tax-percent: 2.0
+  property-rent-interval-hours: 168
+
+events:
+  seasonal-cycle-days: 28
+  money-printer-multiplier: 1.5
+  market-crash-severity: 0.35
+  supply-shortage-multiplier: 1.45
+  competition-duration-hours: 72
+
+integrations:
+  vault: true
+  placeholderapi: true
+  citizens: true
+  decentholograms: true
+  luckperms: true
+  protocollib: true
+
+performance:
+  async-worker-threads: 4
+  gui-refresh-ticks: 40
+  cache-ttl-seconds: 60
+  debug-logging: false

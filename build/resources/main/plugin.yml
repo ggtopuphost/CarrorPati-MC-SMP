@@ -1,0 +1,141 @@
+name: CarorPatiSMP
+version: '2.0.0'
+main: com.carorpati.smp.CarorPatiSMP
+api-version: '1.21.11'
+author: CarorPati SMP Engineering Team
+description: Ultimate production-grade economy suite for Paper 1.21.11 (Java 25)
+softdepend:
+  - Vault
+  - PlaceholderAPI
+  - Citizens
+  - DecentHolograms
+  - LuckPerms
+  - ProtocolLib
+
+commands:
+  money:
+    description: View your wallet and currency balances.
+    usage: /money [player] [currency]
+    aliases: [bal]
+    permission: carorpati.player
+  balance:
+    description: View detailed wallet and bank balance breakdown.
+    usage: /balance [player]
+    permission: carorpati.player
+  pay:
+    description: Transfer money safely to another player with confirmation.
+    usage: /pay <player> <amount> [currency]
+    permission: carorpati.player
+  baltop:
+    description: View the richest players leaderboard.
+    usage: /baltop [page]
+    aliases: [rich]
+    permission: carorpati.player
+  bank:
+    description: Access Banking 2.0 accounts, PIN, deposits, banknotes, and fixed deposits.
+    usage: /bank [deposit|withdraw|transfer|pin|fd|banknote|statement|box]
+    permission: carorpati.player
+  transactions:
+    description: View persistent transaction history.
+    usage: /transactions [page]
+    aliases: [tx]
+    permission: carorpati.player
+  cpstats:
+    description: View economy achievements, wealth tier, prestige, and player statistics.
+    usage: /cpstats [player]
+    permission: carorpati.player
+  cpmenu:
+    description: Open the main CarorPati SMP player dashboard GUI.
+    usage: /cpmenu
+    aliases: [economy, cp]
+    permission: carorpati.player
+  cpbusiness:
+    description: Manage player-owned businesses, products, employees, and payroll.
+    usage: /cpbusiness [create|list|manage|hire|fire|stock|buy|upgrade|transfer|delete]
+    aliases: [business, biz]
+    permission: carorpati.player
+  cpauction:
+    description: Open or interact with the Auction House and Escrow system.
+    usage: /cpauction [sell <price> [buyNow] [hours]|bid <id> <amount>|buy <id>|cancel <id>|history|claim]
+    aliases: [auction, ah]
+    permission: carorpati.player
+  cpjobs:
+    description: View, join, leave, and progress in the 10 SMP jobs.
+    usage: /cpjobs [join <job>|leave <job>|missions|top <job>|gui]
+    aliases: [jobs]
+    permission: carorpati.player
+  cpmarket:
+    description: Trade in the real supply-demand dynamic market.
+    usage: /cpmarket [buy <material> <qty>|sell <material> <qty>|price <material>|report]
+    aliases: [market]
+    permission: carorpati.player
+  cploan:
+    description: Apply for loans, manage collateral, repay installments, and check credit score.
+    usage: /cploan [apply <amount> <termDays>|repay <loanId> <amount>|list|score|collateral]
+    aliases: [loan, loans]
+    permission: carorpati.player
+  cpadmin:
+    description: Open the interactive 18-section Admin Management Console GUI.
+    usage: /cpadmin [section]
+    permission: carorpati.admin
+  cpreload:
+    description: Reload CarorPati SMP configurations safely.
+    usage: /cpreload
+    permission: carorpati.admin
+  cpbackup:
+    description: Create or verify an immediate database backup.
+    usage: /cpbackup [create|list|restore <file>]
+    permission: carorpati.admin.database
+  cpdebug:
+    description: Inspect module health, async executor queue, and database metrics.
+    usage: /cpdebug [status|threads|db]
+    permission: carorpati.admin
+
+permissions:
+  carorpati.player:
+    description: Access all standard CarorPati SMP player economy features.
+    default: true
+  carorpati.admin:
+    description: Master admin access to CarorPati SMP console and commands.
+    default: op
+    children:
+      carorpati.admin.economy: true
+      carorpati.admin.business: true
+      carorpati.admin.auction: true
+      carorpati.admin.jobs: true
+      carorpati.admin.market: true
+      carorpati.admin.banking: true
+      carorpati.admin.loans: true
+      carorpati.admin.npc: true
+      carorpati.admin.statue: true
+      carorpati.admin.database: true
+  carorpati.admin.economy:
+    description: Manage player balances, currencies, taxes, and economy audits.
+    default: op
+  carorpati.admin.business:
+    description: Manage businesses, employees, and payroll interventions.
+    default: op
+  carorpati.admin.auction:
+    description: Manage active auctions, escrow settlements, and forced refunds.
+    default: op
+  carorpati.admin.jobs:
+    description: Adjust job XP, levels, missions, and anti-exploit limits.
+    default: op
+  carorpati.admin.market:
+    description: Override market prices, trigger crashes, or reset supply/demand.
+    default: op
+  carorpati.admin.banking:
+    description: Freeze accounts, manage branches, and adjust interest schedules.
+    default: op
+  carorpati.admin.loans:
+    description: Approve, reject, forgive, or liquidate player loans and collateral.
+    default: op
+  carorpati.admin.npc:
+    description: Create, edit, relocate, and remove CarorPati NPCs.
+    default: op
+  carorpati.admin.statue:
+    description: Create, refresh, and remove Hall of Fame statues.
+    default: op
+  carorpati.admin.database:
+    description: Create, list, and restore SQLite/MySQL backups.
+    default: op

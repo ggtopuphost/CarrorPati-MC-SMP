@@ -1,0 +1,67 @@
+# CarorPati SMP — MiniMessage Localization File
+prefix: "<gold><bold>CarorPati</bold></gold> <dark_gray>»</dark_gray> "
+
+general:
+  no-permission: "<red>You do not have permission to perform this action."
+  player-only: "<red>This command can only be executed by an in-game player."
+  invalid-number: "<red>Please provide a valid positive numeric amount."
+  player-not-found: "<red>Player <white>{player}</white> could not be found."
+  reload-success: "<green>Configuration reloaded in <white>{ms}ms</white>."
+  action-cancelled: "<yellow>Action cancelled."
+  confirm-required: "<yellow>Type <white>/pay {player} {amount} confirm</white> within 30s to confirm this large transfer."
+
+economy:
+  balance-self: "<gray>Wallet: <green>{cash}</green> <dark_gray>|</dark_gray> Bank: <aqua>{bank}</aqua>"
+  balance-other: "<gray>{player} — Wallet: <green>{cash}</green> <dark_gray>|</dark_gray> Bank: <aqua>{bank}</aqua>"
+  pay-sent: "<green>Sent <white>{amount}</white> to <white>{target}</white> <gray>(Fee: {fee}, Tax: {tax})</gray>."
+  pay-received: "<green>Received <white>{amount}</white> from <white>{sender}</white>."
+  insufficient-funds: "<red>Insufficient funds. Required: <white>{required}</white>."
+  limit-exceeded: "<red>Daily transfer limit exceeded. Remaining today: <white>{remaining}</white>."
+  daily-claimed: "<green>Claimed daily reward of <white>{amount}</white>!"
+  already-claimed: "<yellow>You already claimed this reward. Next claim in <white>{remaining}</white>."
+
+banking:
+  deposited: "<green>Deposited <white>{amount}</white> into your bank account."
+  withdrawn: "<green>Withdrew <white>{amount}</white> to your wallet."
+  pin-set: "<green>Your 4–6 digit bank PIN has been updated securely."
+  pin-invalid: "<red>Incorrect bank PIN. Attempts remaining: <white>{remaining}</white>."
+  pin-locked: "<red>Account PIN locked for security. Try again in <white>{remaining}</white>."
+  account-frozen: "<red>This bank account is currently frozen by administration."
+  banknote-issued: "<green>Issued a redeemable banknote worth <white>{amount}</white>."
+  banknote-redeemed: "<green>Redeemed banknote for <white>{amount}</white>."
+  fd-created: "<green>Opened Fixed Deposit #{id} for <white>{amount}</white> maturing in <white>{days} days</white>."
+
+business:
+  created: "<green>Business <white>{name}</white> established for <white>{fee}</white>."
+  product-listed: "<green>Listed <white>{qty}x {item}</white> at <white>{price}</white>."
+  purchased: "<green>Purchased <white>{qty}x {item}</white> from <white>{business}</white> for <white>{total}</white>."
+  employee-hired: "<green>Hired <white>{player}</white> as <white>{rank}</white>."
+  employee-fired: "<yellow>Removed <white>{player}</white> from staff."
+  payroll-paid: "<gray>Payroll settled: <white>{total}</white> paid to <white>{count}</white> employees."
+
+auction:
+  listed: "<green>Auction #{id} created! Starting bid: <white>{start}</white> <gray>(Fee: {fee})</gray>."
+  bid-placed: "<green>You are now highest bidder on Auction #{id} at <white>{amount}</white>."
+  outbid: "<yellow>You were outbid on Auction #{id}. <green>{refund}</green> refunded to your account."
+  bought-now: "<green>Purchased Auction #{id} instantly for <white>{price}</white>."
+  cancelled: "<yellow>Auction #{id} cancelled. Item queued for delivery."
+  delivery-claimed: "<green>Delivered <white>{count}</white> item(s) from your escrow queue."
+
+jobs:
+  joined: "<green>Joined job <white>{job}</white>!"
+  left: "<yellow>Left job <white>{job}</white>."
+  level-up: "<gold>Level Up!</gold> <green>{job}</green> reached <white>Level {level}</white> (+{reward})."
+  mission-complete: "<green>Completed mission <white>{mission}</white> (+{xp} XP, +{reward})."
+
+market:
+  bought: "<green>Bought <white>{qty}x {material}</white> for <white>{total}</white> <gray>(Unit: {unit})</gray>."
+  sold: "<green>Sold <white>{qty}x {material}</white> for <white>{total}</white> <gray>(Unit: {unit})</gray>."
+  crash: "<red><bold>MARKET CRASH:</bold></red> <yellow>Global prices dropped sharply. Recovery underway.</yellow>"
+  recovery: "<green>Market stability restored. Supply and demand rebalancing."
+
+loans:
+  approved: "<green>Loan #{id} approved! Principal <white>{amount}</white> credited. Due in <white>{days} days</white>."
+  rejected: "<red>Loan rejected: <white>{reason}</white>."
+  repaid: "<green>Paid <white>{amount}</white> toward Loan #{id}. Remaining: <white>{remaining}</white>."
+  settled: "<gold>Loan #{id} fully repaid! Collateral released to your delivery queue."
+  defaulted: "<red>Loan #{id} defaulted. Locked collateral seized for liquidation."

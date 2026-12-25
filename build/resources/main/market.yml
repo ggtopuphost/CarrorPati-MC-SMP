@@ -1,0 +1,90 @@
+# Dynamic Supply-Demand Market Configuration
+algorithm:
+  elasticity: 0.45
+  mean-reversion-rate: 0.04
+  spread-percent: 0.06 # Sell price = current * (1 - spread)
+  recalculate-interval-seconds: 60
+  history-retention-points: 168
+
+items:
+  DIAMOND:
+    category: MINERALS
+    base-price: 250.0
+    min-price: 80.0
+    max-price: 900.0
+    initial-stock: 500
+  EMERALD:
+    category: MINERALS
+    base-price: 120.0
+    min-price: 40.0
+    max-price: 450.0
+  GOLD_INGOT:
+    category: MINERALS
+    base-price: 45.0
+    min-price: 15.0
+    max-price: 180.0
+  IRON_INGOT:
+    category: MINERALS
+    base-price: 22.0
+    min-price: 8.0
+    max-price: 90.0
+  NETHERITE_INGOT:
+    category: MINERALS
+    base-price: 2400.0
+    min-price: 900.0
+    max-price: 8500.0
+  COAL:
+    category: MINERALS
+    base-price: 6.0
+    min-price: 2.0
+    max-price: 25.0
+  REDSTONE:
+    category: MINERALS
+    base-price: 5.5
+    min-price: 2.0
+    max-price: 24.0
+  OAK_LOG:
+    category: TIMBER
+    base-price: 4.5
+    min-price: 1.5
+    max-price: 20.0
+  SPRUCE_LOG:
+    category: TIMBER
+    base-price: 4.8
+    min-price: 1.5
+    max-price: 22.0
+  WHEAT:
+    category: AGRICULTURE
+    base-price: 3.5
+    min-price: 1.0
+    max-price: 18.0
+  CARROT:
+    category: AGRICULTURE
+    base-price: 3.0
+    min-price: 1.0
+    max-price: 16.0
+  SUGAR_CANE:
+    category: AGRICULTURE
+    base-price: 4.0
+    min-price: 1.2
+    max-price: 20.0
+  COOKED_BEEF:
+    category: PROVISIONS
+    base-price: 7.5
+    min-price: 2.5
+    max-price: 30.0
+  ENDER_PEARL:
+    category: RARE
+    base-price: 65.0
+    min-price: 20.0
+    max-price: 260.0
+  BLAZE_ROD:
+    category: RARE
+    base-price: 85.0
+    min-price: 25.0
+    max-price: 320.0
+  OBSIDIAN:
+    category: BUILDING
+    base-price: 18.0
+    min-price: 6.0
+    max-price: 75.0

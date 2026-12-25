@@ -1,0 +1,48 @@
+# NPC System Default Registry (managed persistently in SQLite/MySQL)
+restore-on-chunk-load: true
+restore-on-startup: true
+despawn-duplicates: true
+prefer-citizens-if-present: true
+interaction-cooldown-ms: 500
+
+defaults:
+  - id: central-banker
+    type: BANKER
+    name: "<gold>Central Banker"
+    world: world
+    x: 2.5
+    y: 64.0
+    z: 2.5
+    yaw: 180.0
+    pitch: 0.0
+    action: "GUI:BANK"
+  - id: market-broker
+    type: MARKET_TRADER
+    name: "<green>Grand Market Broker"
+    world: world
+    x: 8.5
+    y: 64.0
+    z: 2.5
+    yaw: 180.0
+    pitch: 0.0
+    action: "GUI:MARKET"
+  - id: auction-agent
+    type: AUCTION_AGENT
+    name: "<light_purple>Escrow Auction Agent"
+    world: world
+    x: -4.5
+    y: 64.0
+    z: 2.5
+    yaw: 180.0
+    pitch: 0.0
+    action: "GUI:AUCTION"
+  - id: job-master
+    type: JOB_MASTER
+    name: "<aqua>Guild Job Master"
+    world: world
+    x: -10.5
+    y: 64.0
+    z: 2.5
+    yaw: 180.0
+    pitch: 0.0
+    action: "GUI:JOBS"

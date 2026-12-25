@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.carorpati.smp.CommerceLogicTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-25T16:20:00.337Z" hostname="localhost" time="0.162">
+  <properties/>
+  <testcase name="businessProfitAndEmployeeRankMatrixMatchPolicy()" classname="com.carorpati.smp.CommerceLogicTest" time="0.081"/>
+  <testcase name="antiExploitBlocksPlacedBreakCycleAndXpBurst()" classname="com.carorpati.smp.CommerceLogicTest" time="0.02"/>
+  <testcase name="marketItemSpreadAndOverrideWorkDeterministically()" classname="com.carorpati.smp.CommerceLogicTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

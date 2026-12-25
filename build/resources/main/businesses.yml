@@ -1,0 +1,32 @@
+# Business Management Configuration
+creation-fee: 25000.0
+max-businesses-per-player: 3
+max-name-length: 32
+min-name-length: 3
+sales-tax-percent: 2.0
+payroll-interval-hours: 24
+daily-report-hour-utc: 0
+default-inventory-slots: 27
+max-level: 10
+
+upgrades:
+  2: { cost: 50000.0, max-employees: 5, inventory-slots: 36, tax-discount: 0.05 }
+  3: { cost: 125000.0, max-employees: 8, inventory-slots: 45, tax-discount: 0.10 }
+  4: { cost: 250000.0, max-employees: 12, inventory-slots: 54, tax-discount: 0.15 }
+  5: { cost: 500000.0, max-employees: 18, inventory-slots: 54, tax-discount: 0.20 }
+
+categories:
+  GENERAL_STORE: "General Store"
+  RESTAURANT: "Restaurant"
+  MINING_COMPANY: "Mining Company"
+  FARMING_COMPANY: "Farming Company"
+  WEAPON_SHOP: "Weapon Shop"
+  ARMOR_SHOP: "Armor Shop"
+  MATERIAL_SHOP: "Material Shop"
+  CUSTOM: "Custom Business"
+
+employee-ranks:
+  TRAINEE: { permissions: [VIEW_STOCK] }
+  CLERK: { permissions: [VIEW_STOCK, SELL_PRODUCT, RESTOCK] }
+  SUPERVISOR: { permissions: [VIEW_STOCK, SELL_PRODUCT, RESTOCK, SET_PRICE, VIEW_REPORTS] }
+  MANAGER: { permissions: [VIEW_STOCK, SELL_PRODUCT, RESTOCK, SET_PRICE, VIEW_REPORTS, HIRE_FIRE, WITHDRAW_REVENUE] }

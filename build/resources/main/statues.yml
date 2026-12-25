@@ -1,0 +1,24 @@
+# Millionaire Hall of Fame Statue System Configuration
+enabled: true
+refresh-interval-minutes: 15
+particles-enabled: true
+particle-type: END_ROD
+use-decent-holograms-if-present: true
+# Note: Full skin-to-voxel conversion is NOT supported natively by Paper 1.21.11.
+# Statues use real player heads (PlayerProfile skin texture) mounted on a configurable
+# pedestal + armor/display-entity body with TextDisplay holograms.
+mode: DISPLAY_ENTITY_WITH_PLAYER_HEAD
+
+pedestal-palettes:
+  1: [NETHERITE_BLOCK, GOLD_BLOCK, GLOWSTONE]
+  2: [IRON_BLOCK, DIAMOND_BLOCK, SEA_LANTERN]
+  3: [COPPER_BLOCK, RAW_GOLD_BLOCK, LANTERN]
+  default: [QUARTZ_BLOCK, POLISHED_DEEPSLATE, LANTERN]
+
+wealth-tiers:
+  - { name: "Bronze Citizen", min-wealth: 0.0 }
+  - { name: "Silver Trader", min-wealth: 50000.0 }
+  - { name: "Gold Merchant", min-wealth: 250000.0 }
+  - { name: "Diamond Tycoon", min-wealth: 1000000.0 }
+  - { name: "CarorPati", min-wealth: 10000000.0 }
+  - { name: "Sovereign Billionaire", min-wealth: 1000000000.0 }

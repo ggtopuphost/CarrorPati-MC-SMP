@@ -1,0 +1,73 @@
+# Jobs & Progression System Configuration
+max-active-jobs: 3
+switch-cooldown-minutes: 30
+max-level: 100
+xp-base: 120.0
+xp-exponent: 1.38
+anti-exploit:
+  placed-block-tracking-limit: 15000
+  action-cooldown-ms: 250
+  max-xp-per-minute: 600.0
+  afk-idle-seconds: 120
+
+jobs:
+  MINER:
+    display-name: Miner
+    icon: DIAMOND_PICKAXE
+    base-pay: 4.5
+    base-xp: 8.0
+    perk: "Bonus ore yield chance (+0.5% per level)"
+  FARMER:
+    display-name: Farmer
+    icon: GOLDEN_HOE
+    base-pay: 3.8
+    base-xp: 7.0
+    perk: "Extra crop harvest payout (+0.6% per level)"
+  HUNTER:
+    display-name: Hunter
+    icon: IRON_SWORD
+    base-pay: 6.5
+    base-xp: 11.0
+    perk: "Increased bounty from hostile mobs (+0.7% per level)"
+  FISHERMAN:
+    display-name: Fisherman
+    icon: FISHING_ROD
+    base-pay: 5.5
+    base-xp: 9.5
+    perk: "Treasure catch bonus payout (+0.5% per level)"
+  LUMBERJACK:
+    display-name: Lumberjack
+    icon: DIAMOND_AXE
+    base-pay: 4.0
+    base-xp: 7.5
+    perk: "Bonus timber payout (+0.5% per level)"
+  BUILDER:
+    display-name: Builder
+    icon: BRICKS
+    base-pay: 2.2
+    base-xp: 4.5
+    perk: "Material rebate on placed structures (+0.4% per level)"
+  MERCHANT:
+    display-name: Merchant
+    icon: EMERALD
+    base-pay: 5.0
+    base-xp: 10.0
+    perk: "Reduced auction & market fees (+0.2% per level, max 25%)"
+  BLACKSMITH:
+    display-name: Blacksmith
+    icon: ANVIL
+    base-pay: 7.0
+    base-xp: 12.0
+    perk: "Repair & forging bonus income (+0.6% per level)"
+  EXPLORER:
+    display-name: Explorer
+    icon: SPYGLASS
+    base-pay: 8.0
+    base-xp: 14.0
+    perk: "New chunk discovery multiplier (+0.5% per level)"
+  ENCHANTER:
+    display-name: Enchanter
+    icon: ENCHANTING_TABLE
+    base-pay: 9.0
+    base-xp: 15.0
+    perk: "XP bottle & enchanting bonus payout (+0.6% per level)"

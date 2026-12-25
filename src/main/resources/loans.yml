@@ -1,0 +1,34 @@
+# Loan & Credit System Configuration
+min-loan-amount: 1000.0
+max-loan-amount: 500000.0
+max-active-loans-per-player: 2
+default-credit-score: 650
+min-credit-score: 300
+max-credit-score: 850
+base-interest-rate: 0.08 # 8% per term baseline
+min-interest-rate: 0.04
+max-interest-rate: 0.28
+late-fee-percent: 0.05
+grace-period-hours: 24
+collateral-required-above: 25000.0
+collateral-ratio: 0.50 # Collateral value >= 50% of principal
+auto-approve-below: 15000.0
+scheduler-interval-seconds: 60
+
+tiers:
+  PRIME:
+    min-score: 750
+    max-amount: 500000.0
+    rate-modifier: -0.03
+  STANDARD:
+    min-score: 620
+    max-amount: 150000.0
+    rate-modifier: 0.0
+  SUBPRIME:
+    min-score: 500
+    max-amount: 40000.0
+    rate-modifier: 0.08
+  HIGH_RISK:
+    min-score: 300
+    max-amount: 10000.0
+    rate-modifier: 0.16

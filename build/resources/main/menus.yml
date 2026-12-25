@@ -1,0 +1,42 @@
+# CarorPati SMP GUI Layout Definitions
+player-menu:
+  title: "<dark_gray>CarorPati SMP · Main Menu"
+  size: 54
+  filler-material: GRAY_STAINED_GLASS_PANE
+  items:
+    profile: { slot: 10, material: PLAYER_HEAD, name: "<gold>Player Profile" }
+    wallet: { slot: 12, material: EMERALD, name: "<green>Wallet & Currencies" }
+    bank: { slot: 14, material: GOLD_BLOCK, name: "<yellow>Banking 2.0" }
+    business: { slot: 16, material: CHEST, name: "<aqua>Business Manager" }
+    auction: { slot: 28, material: ENDER_CHEST, name: "<light_purple>Auction House" }
+    jobs: { slot: 30, material: DIAMOND_PICKAXE, name: "<blue>Jobs & Missions" }
+    market: { slot: 32, material: COMPASS, name: "<green>Dynamic Market" }
+    loans: { slot: 34, material: WRITABLE_BOOK, name: "<red>Loans & Credit" }
+    leaderboards: { slot: 40, material: NETHER_STAR, name: "<gold>Millionaire Hall" }
+    achievements: { slot: 41, material: EXPERIENCE_BOTTLE, name: "<aqua>Achievements" }
+    transactions: { slot: 42, material: PAPER, name: "<white>Transaction Log" }
+    settings: { slot: 49, material: COMPARATOR, name: "<gray>Preferences" }
+
+admin-menu:
+  title: "<dark_red>CarorPati Admin Console"
+  size: 54
+  filler-material: BLACK_STAINED_GLASS_PANE
+  sections:
+    economy: { slot: 0, material: EMERALD }
+    players: { slot: 1, material: PLAYER_HEAD }
+    businesses: { slot: 2, material: CHEST }
+    employees: { slot: 3, material: NAME_TAG }
+    auctions: { slot: 4, material: ENDER_CHEST }
+    escrow: { slot: 5, material: HOPPER }
+    jobs: { slot: 6, material: DIAMOND_PICKAXE }
+    market: { slot: 7, material: COMPASS }
+    banking: { slot: 8, material: GOLD_BLOCK }
+    loans: { slot: 9, material: WRITABLE_BOOK }
+    npcs: { slot: 10, material: VILLAGER_SPAWN_EGG }
+    statues: { slot: 11, material: ARMOR_STAND }
+    events: { slot: 12, material: BEACON }
+    taxes: { slot: 13, material: GOLD_NUGGET }
+    settings: { slot: 14, material: COMPARATOR }
+    database: { slot: 15, material: COMMAND_BLOCK }
+    audit: { slot: 16, material: BOOK }
+    analytics: { slot: 17, material: MAP }
